@@ -1,0 +1,66 @@
+:root {
+    --green-dark: #1b4d3a;
+    --green-banner: #5c8869;
+    --white: #fff;
+    --gray: #e0e0e0;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.header { background: var(--green-dark); color: var(--white); padding: 12px 0; }
+.header__inner { display: flex; justify-content: space-between; align-items: center; }
+.logo img { height: 32px; }
+.menu a { color: var(--white); text-decoration: none; margin-left: 25px; font-size: 14px; }
+.banner { background: var(--green-banner); padding: 60px 0; }
+.banner__inner { display: flex; gap: 40px; align-items: center; }
+.banner__text h1 { font-size: 48px; margin-bottom: 20px; color: var(--white); }
+.btn { display: inline-block; padding: 12px 30px; border-radius: 8px; text-decoration: none; font-weight: bold; cursor: pointer; background: var(--white); color: var(--green-dark); border: none; }
+.banner__img img { width: 500px; height: auto; border-radius: 12px; object-fit: cover; }
+.services { padding: 60px 0; background: var(--white); }
+.services__inner { display: flex; gap: 30px; justify-content: center; }
+.card { background: var(--white); border: 1px solid var(--gray); border-radius: 12px; padding: 30px; text-align: center; width: 280px; transition: transform 0.3s; }
+.card:hover { transform: translateY(-5px); }
+.card__icon { width: 80px; height: auto; margin-bottom: 15px; }
+.card h3 { margin: 10px 0; font-size: 20px; }
+.price { font-size: 22px; font-weight: bold; color: var(--green-dark); margin: 10px 0; }
+.btn--outline { border: 2px solid var(--green-dark); color: var(--green-dark); background: transparent; }
+@media (max-width: 768px) {
+    .banner__inner { flex-direction: column; text-align: center; }
+    .banner__img img { width: 100%; max-width: 400px; position: relative; left: 20px  }
+    .services__inner { flex-direction: column; align-items: center; gap: 30px; }
+    .card { width: 90%; }
+}
+
+/* Основной контейнер должен быть ограничен */
+.container {
+    max-width: 1200px; /* Ограничиваем ширину контента */
+    margin: 0 auto;    /* Центрируем */
+    padding: 0 20px;
+    width: 100%;
+}
+
+/* Сам подвал (темная полоса) растягивается на 100% */
+.footer {
+    background-color: #2e4a32;
+    width: 100%;       /* На всю ширину экрана */
+    padding: 25px 0;
+    margin-top: 50px;  /* Отступ от карточек */
+    color: #ffffff;
+}
+
+/* Внутри подвала элементы выстраиваются в ряд */
+.footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer__item {
+    flex: 1;
+    text-align: center;
+    font-size: 13px;
+}
+
+.footer__item:first-child { text-align: left; }
+.footer__item:last-child { text-align: right; }
+.footer__item:not(:last-child) { border-right: 1px solid #4b6b50; }
